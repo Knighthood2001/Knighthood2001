@@ -19,12 +19,12 @@ jobs:
       contents: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         
       - name: Set up Python
-        uses: actions/setup-python@v4  # 必须包含这一步以获取代码
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.8"
+          python-version: "3.12"
           
       - name: Install dependencies
         run: |
