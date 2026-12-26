@@ -119,38 +119,38 @@
   <tbody>
     <tr>
       <td><a href="https://pypi.org/project/ros-pointcloud-recorder/"><b>ros-pointcloud-recorder</b></a></td>
-      <td align="center">13</td>
-      <td align="center">5,764</td>
+      <td align="center">1</td>
+      <td align="center">5,765</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2json/"><b>tree2json</b></a></td>
       <td align="center">3</td>
-      <td align="center">5,888</td>
+      <td align="center">5,891</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2proj/"><b>tree2proj</b></a></td>
-      <td align="center">2</td>
-      <td align="center">2,857</td>
+      <td align="center">4</td>
+      <td align="center">2,861</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/auto-model-monitor/"><b>auto-model-monitor</b></a></td>
-      <td align="center">6</td>
-      <td align="center">11,407</td>
+      <td align="center">2</td>
+      <td align="center">11,409</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/numpytable/"><b>numpytable</b></a></td>
-      <td align="center">7</td>
-      <td align="center">1,775</td>
+      <td align="center">5</td>
+      <td align="center">1,780</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/vsce-downloads/"><b>vsce-downloads</b></a></td>
-      <td align="center">5</td>
-      <td align="center">1,978</td>
+      <td align="center">8</td>
+      <td align="center">1,986</td>
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">36</td>
-      <td align="center">29,669</td>
+      <td align="center">23</td>
+      <td align="center">29,692</td>
     </tr>
   </tbody>
 </table>
