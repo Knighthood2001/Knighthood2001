@@ -119,38 +119,38 @@
   <tbody>
     <tr>
       <td><a href="https://pypi.org/project/ros-pointcloud-recorder/"><b>ros-pointcloud-recorder</b></a></td>
-      <td align="center">19</td>
-      <td align="center">5,784</td>
+      <td align="center">13</td>
+      <td align="center">5,797</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2json/"><b>tree2json</b></a></td>
-      <td align="center">18</td>
-      <td align="center">5,909</td>
+      <td align="center">15</td>
+      <td align="center">5,924</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2proj/"><b>tree2proj</b></a></td>
-      <td align="center">10</td>
-      <td align="center">2,871</td>
+      <td align="center">1</td>
+      <td align="center">2,872</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/auto-model-monitor/"><b>auto-model-monitor</b></a></td>
-      <td align="center">37</td>
-      <td align="center">11,446</td>
+      <td align="center">21</td>
+      <td align="center">11,467</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/numpytable/"><b>numpytable</b></a></td>
       <td align="center">3</td>
-      <td align="center">1,783</td>
+      <td align="center">1,786</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/vsce-downloads/"><b>vsce-downloads</b></a></td>
       <td align="center">7</td>
-      <td align="center">1,993</td>
+      <td align="center">2,000</td>
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">94</td>
-      <td align="center">29,786</td>
+      <td align="center">60</td>
+      <td align="center">29,846</td>
     </tr>
   </tbody>
 </table>
@@ -179,13 +179,13 @@
     </tr>
     <tr>
       <td><a href="https://marketplace.visualstudio.com/items?itemName=knighthood2001.ros-quick-runner"><b>ros-quick-runner</b></a></td>
-      <td align="center">0</td>
-      <td align="center">569</td>
+      <td align="center">1</td>
+      <td align="center">570</td>
     </tr>
     <tr>
       <td><a href="https://marketplace.visualstudio.com/items?itemName=knighthood2001.ros2-quick-runner"><b>ros2-quick-runner</b></a></td>
-      <td align="center">0</td>
-      <td align="center">459</td>
+      <td align="center">2</td>
+      <td align="center">461</td>
     </tr>
     <tr>
       <td><a href="https://marketplace.visualstudio.com/items?itemName=knighthood2001.md-translator"><b>md-translator</b></a></td>
@@ -194,8 +194,8 @@
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">2</td>
-      <td align="center">3,834</td>
+      <td align="center">5</td>
+      <td align="center">3,837</td>
     </tr>
   </tbody>
 </table>
