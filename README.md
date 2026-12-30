@@ -189,13 +189,13 @@
     </tr>
     <tr>
       <td><a href="https://marketplace.visualstudio.com/items?itemName=knighthood2001.md-translator"><b>md-translator</b></a></td>
-      <td align="center">3</td>
-      <td align="center">1,155</td>
+      <td align="center">4</td>
+      <td align="center">1,156</td>
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">7</td>
-      <td align="center">3,845</td>
+      <td align="center">8</td>
+      <td align="center">3,846</td>
     </tr>
   </tbody>
 </table>
