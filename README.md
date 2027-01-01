@@ -119,38 +119,38 @@
   <tbody>
     <tr>
       <td><a href="https://pypi.org/project/ros-pointcloud-recorder/"><b>ros-pointcloud-recorder</b></a></td>
-      <td align="center">12</td>
-      <td align="center">5,819</td>
+      <td align="center">5</td>
+      <td align="center">5,824</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2json/"><b>tree2json</b></a></td>
-      <td align="center">2</td>
-      <td align="center">5,944</td>
+      <td align="center">6</td>
+      <td align="center">5,950</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2proj/"><b>tree2proj</b></a></td>
-      <td align="center">5</td>
-      <td align="center">2,880</td>
+      <td align="center">4</td>
+      <td align="center">2,884</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/auto-model-monitor/"><b>auto-model-monitor</b></a></td>
-      <td align="center">1</td>
-      <td align="center">11,474</td>
+      <td align="center">2</td>
+      <td align="center">11,476</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/numpytable/"><b>numpytable</b></a></td>
-      <td align="center">15</td>
-      <td align="center">1,815</td>
+      <td align="center">9</td>
+      <td align="center">1,824</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/vsce-downloads/"><b>vsce-downloads</b></a></td>
       <td align="center">6</td>
-      <td align="center">2,016</td>
+      <td align="center">2,022</td>
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">41</td>
-      <td align="center">29,948</td>
+      <td align="center">32</td>
+      <td align="center">29,980</td>
     </tr>
   </tbody>
 </table>
@@ -174,7 +174,7 @@
   <tbody>
     <tr>
       <td><a href="https://marketplace.visualstudio.com/items?itemName=knighthood2001.urdf-formatting"><b>urdf-formatting</b></a></td>
-      <td align="center">1</td>
+      <td align="center">0</td>
       <td align="center">1,658</td>
     </tr>
     <tr>
@@ -194,7 +194,7 @@
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">1</td>
+      <td align="center">0</td>
       <td align="center">3,847</td>
     </tr>
   </tbody>
