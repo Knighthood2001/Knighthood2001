@@ -119,38 +119,38 @@
   <tbody>
     <tr>
       <td><a href="https://pypi.org/project/ros-pointcloud-recorder/"><b>ros-pointcloud-recorder</b></a></td>
-      <td align="center">5</td>
-      <td align="center">5,824</td>
+      <td align="center">1</td>
+      <td align="center">5,825</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2json/"><b>tree2json</b></a></td>
-      <td align="center">6</td>
-      <td align="center">5,950</td>
+      <td align="center">7</td>
+      <td align="center">5,957</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/tree2proj/"><b>tree2proj</b></a></td>
       <td align="center">4</td>
-      <td align="center">2,884</td>
+      <td align="center">2,888</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/auto-model-monitor/"><b>auto-model-monitor</b></a></td>
-      <td align="center">2</td>
-      <td align="center">11,476</td>
+      <td align="center">31</td>
+      <td align="center">11,507</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/numpytable/"><b>numpytable</b></a></td>
-      <td align="center">9</td>
-      <td align="center">1,824</td>
+      <td align="center">1</td>
+      <td align="center">1,825</td>
     </tr>
     <tr>
       <td><a href="https://pypi.org/project/vsce-downloads/"><b>vsce-downloads</b></a></td>
-      <td align="center">6</td>
-      <td align="center">2,022</td>
+      <td align="center">9</td>
+      <td align="center">2,031</td>
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">32</td>
-      <td align="center">29,980</td>
+      <td align="center">53</td>
+      <td align="center">30,033</td>
     </tr>
   </tbody>
 </table>
@@ -189,13 +189,13 @@
     </tr>
     <tr>
       <td><a href="https://marketplace.visualstudio.com/items?itemName=knighthood2001.md-translator"><b>md-translator</b></a></td>
-      <td align="center">1</td>
-      <td align="center">1,157</td>
+      <td align="center">4</td>
+      <td align="center">1,160</td>
     </tr>
     <tr>
       <td><b>Total</b></td>
-      <td align="center">1</td>
-      <td align="center">3,848</td>
+      <td align="center">4</td>
+      <td align="center">3,851</td>
     </tr>
   </tbody>
 </table>
